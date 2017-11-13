@@ -61,10 +61,10 @@ Preliminary outline of components:
 ## Wireframes
 
 This app will have a splash screen with the Start button, instructions and links to my Github and LinkedIn.
-![splash](docs/wireframes/splash.png)
+![splash](https://github.com/suhanw/tmnt_react/blob/master/docs/wireframes/splash.png)
 
 The app will enter into the main viewport when the user starts the game.
-![main](docs/wireframes/main.png)
+![main](https://github.com/suhanw/tmnt_react/blob/master/docs/wireframes/main.png)
 
 ## Implementation Timeline
 
